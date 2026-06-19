@@ -3,151 +3,217 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Scoops on the Cape | Cape Cod Ice Cream</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <title>SCOOPS ON THE CAPE | Arcade Ice Cream</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="scanlines"></div>
 
   <!-- NAV -->
   <nav>
     <div class="nav-inner">
-      <a href="#" class="logo">🍦 Scoops on the Cape</a>
+      <a href="#" class="logo"><span class="pac-nav"></span> SCOOPS</a>
       <ul>
-        <li><a href="#flavors">Flavors</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#hours">Hours</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#flavors">FLAVORS</a></li>
+        <li><a href="#map">FIND US</a></li>
+        <li><a href="#hours">HOURS</a></li>
       </ul>
+      <div class="nav-score">HI&#8209;SCORE: <span id="hi-score">12,500</span></div>
     </div>
   </nav>
 
   <!-- HERO -->
   <section class="hero">
+    <div class="dot-grid"></div>
     <div class="hero-content">
-      <p class="hero-eyebrow">Est. 1987 · Falmouth, Cape Cod</p>
-      <h1>Life's Better<br />With a Scoop</h1>
-      <p class="hero-sub">Hand-crafted small-batch ice cream made with local Cape Cod dairy, fresh fruit, and a whole lot of love.</p>
-      <a href="#flavors" class="btn">Explore Flavors</a>
+      <p class="insert-coin blink">— INSERT COIN TO LICK —</p>
+      <h1>SCOOPS<br/><span class="white">ON THE</span><br/>CAPE</h1>
+      <p class="hero-sub">HANDCRAFTED ICE CREAM · FALMOUTH, MA · EST. 1987</p>
+      <a href="#flavors" class="btn-retro">▶ SELECT FLAVOR</a>
     </div>
-    <div class="hero-waves">
-      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,64 C360,120 1080,0 1440,64 L1440,120 L0,120 Z" fill="#fff8f0"/>
-      </svg>
+
+    <div class="arcade-strip">
+      <div class="pellet-track">
+        <span class="p"></span><span class="p"></span><span class="p"></span>
+        <span class="pp"></span>
+        <span class="p"></span><span class="p"></span><span class="p"></span>
+        <span class="pp"></span>
+        <span class="p"></span><span class="p"></span><span class="p"></span>
+        <span class="p"></span><span class="p"></span>
+        <span class="pp"></span>
+        <span class="p"></span><span class="p"></span><span class="p"></span>
+      </div>
+      <div class="characters">
+        <div class="ghost-sprite" style="background:#FF0000"><span class="eye l"></span><span class="eye r"></span></div>
+        <div class="ghost-sprite" style="background:#FFB8FF"><span class="eye l"></span><span class="eye r"></span></div>
+        <div class="ghost-sprite" style="background:#00FFFF"><span class="eye l"></span><span class="eye r"></span></div>
+        <div class="ghost-sprite" style="background:#FFB852"><span class="eye l"></span><span class="eye r"></span></div>
+        <div class="pac"></div>
+      </div>
     </div>
   </section>
 
   <!-- FLAVORS -->
   <section class="flavors" id="flavors">
     <div class="container">
-      <h2>This Week's Flavors</h2>
-      <p class="section-sub">Rotating selection · New flavors every Friday</p>
+      <div class="sec-head">
+        <h2>◄ FLAVOR SELECT ►</h2>
+        <p class="sec-sub">20 FLAVORS · ROTATING WEEKLY · LOCALLY CRAFTED · CAPE COD, MA</p>
+      </div>
       <div class="flavor-grid">
-        <div class="flavor-card">
-          <div class="flavor-icon">🍓</div>
-          <h3>Cape Strawberry</h3>
-          <p>Fresh-picked Falmouth strawberries churned into our cream base. Bright, sweet, and unmistakably local.</p>
-          <span class="badge">Fan Favorite</span>
-        </div>
-        <div class="flavor-card">
-          <div class="flavor-icon">🫐</div>
-          <h3>Wellfleet Blueberry</h3>
-          <p>Wild blueberries from the Outer Cape swirled with honey-kissed vanilla cream.</p>
-        </div>
-        <div class="flavor-card">
-          <div class="flavor-icon">🧁</div>
-          <h3>Sea Salt Caramel</h3>
-          <p>Buttery caramel ribbons folded through vanilla bean, finished with a pinch of Atlantic sea salt.</p>
-          <span class="badge">New</span>
-        </div>
-        <div class="flavor-card">
-          <div class="flavor-icon">🍫</div>
-          <h3>Chatham Dark Chocolate</h3>
-          <p>72% dark chocolate sourced from a local Chatham chocolatier. Rich, deep, and not too sweet.</p>
-        </div>
-        <div class="flavor-card">
-          <div class="flavor-icon">🍑</div>
-          <h3>Peach Cobbler</h3>
-          <p>Summer peaches with a brown-sugar cinnamon swirl and buttery graham cracker crumble.</p>
-        </div>
-        <div class="flavor-card">
-          <div class="flavor-icon">🌿</div>
-          <h3>Mint Chip</h3>
-          <p>Real peppermint leaf steeped in cream, then studded with dark chocolate chips. A classic done right.</p>
-        </div>
+
+        <div class="fc"><div class="fi">🟡</div><h3>PAC-MAN LEMON</h3><p>Falmouth lemon curd churned with sweet cream. Tart, bright, unstoppable.</p><span class="badge yb">★ CLASSIC</span></div>
+        <div class="fc"><div class="fi">👻</div><h3>GHOST PEPPER MANGO</h3><p>Sweet Cape mango with a haunting ghost pepper caramel swirl. Boo.</p><span class="badge rb">🔥 SPICY</span></div>
+        <div class="fc"><div class="fi">🍒</div><h3>CHERRY BOMB JUBILEE</h3><p>Dark Bing cherries, amaretto swirl, fudge ribbons. The cherry bonus.</p><span class="badge pb">⭐ FAN FAV</span></div>
+        <div class="fc"><div class="fi">🔴</div><h3>BLINKY'S RASPBERRY</h3><p>Tart Truro raspberries + white chocolate swirl. He's always chasing.</p></div>
+
+        <div class="fc"><div class="fi">🩷</div><h3>PINKY'S STRAWBERRY</h3><p>Cape strawberries with a pink lemonade ambush swirl. She'll cut you off.</p><span class="badge pb">★ NEW</span></div>
+        <div class="fc"><div class="fi">🩵</div><h3>INKY'S BLUE LAGOON</h3><p>Wild blueberry + butterfly pea flower cream. Unpredictable. Unforgettable.</p></div>
+        <div class="fc"><div class="fi">🟠</div><h3>CLYDE'S CREAMSICLE</h3><p>Orange and vanilla cream. Clyde is chill. Clyde is sweet. Be like Clyde.</p><span class="badge ob">★ CLASSIC</span></div>
+        <div class="fc"><div class="fi">⭐</div><h3>HIGH SCORE HONEY</h3><p>Barnstable wildflower honey + hand-dried Cape lavender. Top of the board.</p></div>
+
+        <div class="fc"><div class="fi">💚</div><h3>EXTRA LIFE MINT CHIP</h3><p>Real peppermint leaf steeped in cream, dark chocolate chips. The reset.</p><span class="badge gb">★ CLASSIC</span></div>
+        <div class="fc"><div class="fi">🎮</div><h3>INSERT COIN CARAMEL</h3><p>Salted caramel, pretzel ribbons, neon candy shell crunch. Pay to play.</p></div>
+        <div class="fc"><div class="fi">🌊</div><h3>NAUSET WAVE COCONUT</h3><p>Toasted coconut + pineapple swirl + macadamia. The Outer Cape in a cup.</p></div>
+        <div class="fc"><div class="fi">🍫</div><h3>CHATHAM DARK FUDGE</h3><p>72% Chatham chocolatier dark folded into dense fudge cream. Boss level.</p><span class="badge rb">★ INTENSE</span></div>
+
+        <div class="fc"><div class="fi">🏕️</div><h3>OUTER CAPE S'MORES</h3><p>Graham cracker base, marshmallow swirl, dark chocolate chunks. Campfire.</p></div>
+        <div class="fc"><div class="fi">🎵</div><h3>BONUS ROUND BUTTER</h3><p>Rich butterscotch with toffee crunch. You made it this far. You earned it.</p><span class="badge yb">★ NEW</span></div>
+        <div class="fc"><div class="fi">🦞</div><h3>CAPE COD CRANBERRY</h3><p>Tart Harwich cranberries in sweet cream base. 100% grown right here.</p></div>
+        <div class="fc"><div class="fi">🍵</div><h3>WELLFLEET MATCHA</h3><p>Ceremonial-grade matcha with sweet milk base. Earthy, bright, brilliant.</p><span class="badge gb">★ NEW</span></div>
+
+        <div class="fc"><div class="fi">🫐</div><h3>POWER PELLET BLUEBERRY</h3><p>Wild Cape blueberries with a pop-candy core. Eat them ALL for bonus points.</p><span class="badge cb">⭐ FAN FAV</span></div>
+        <div class="fc"><div class="fi">🍑</div><h3>P-TOWN PEACH COBBLER</h3><p>Outer Cape peaches, cinnamon brown sugar crumble. Provincetown sunset.</p></div>
+        <div class="fc"><div class="fi">☕</div><h3>GAME OVER COFFEE</h3><p>Cold brew from a Falmouth roastery + toffee crunch. Dark. Worth it.</p><span class="badge rb">★ BOLD</span></div>
+        <div class="fc"><div class="fi">🎂</div><h3>BIRTHDAY CAKE 1-UP</h3><p>Vanilla cake, rainbow sprinkles, frosting ribbons. Classic lives never die.</p><span class="badge pb">★ CLASSIC</span></div>
+
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="container about-grid">
-      <div class="about-img">
-        <div class="about-img-inner">
-          <span class="big-emoji">🏖️</span>
-          <p>Falmouth, MA</p>
-        </div>
+  <!-- MAP -->
+  <section class="map-section" id="map">
+    <div class="container">
+      <div class="sec-head">
+        <h2>◄ FIND US ►</h2>
+        <p class="sec-sub">142 MAIN ST · FALMOUTH, MA 02540</p>
       </div>
-      <div class="about-text">
-        <h2>Made on the Cape,<br />Loved by the Cape</h2>
-        <p>Scoops on the Cape has been a Falmouth institution since 1987. What started as a single hand-cranked freezer and a dream has grown into a beloved local landmark — but our recipes and our roots haven't changed a bit.</p>
-        <p>Every batch is made fresh each morning using dairy from Hornstra Farms in Norwell, seasonal fruit from local growers, and zero artificial flavors or preservatives.</p>
-        <div class="about-stats">
-          <div class="stat"><span>38</span><small>Years on the Cape</small></div>
-          <div class="stat"><span>50+</span><small>Rotating Flavors</small></div>
-          <div class="stat"><span>100%</span><small>Local Dairy</small></div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="map-wrap">
+        <div class="map-frame">
+          <div class="map-label">CAPE COD — FALMOUTH, MA</div>
+          <svg viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg" class="cc-map">
+            <defs>
+              <pattern id="water" width="24" height="24" patternUnits="userSpaceOnUse">
+                <rect width="24" height="24" fill="#001433"/>
+                <line x1="0" y1="12" x2="24" y2="12" stroke="#002266" stroke-width="0.8" opacity="0.6"/>
+              </pattern>
+              <pattern id="land" width="6" height="6" patternUnits="userSpaceOnUse">
+                <rect width="6" height="6" fill="#0d2e1e"/>
+                <rect x="0" y="0" width="1" height="1" fill="#175c38" opacity="0.7"/>
+                <rect x="3" y="3" width="1" height="1" fill="#175c38" opacity="0.7"/>
+              </pattern>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="3" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <filter id="mglow">
+                <feGaussianBlur stdDeviation="6" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
 
-  <!-- HOURS & LOCATION -->
-  <section class="hours" id="hours">
-    <div class="container hours-grid">
-      <div>
-        <h2>Hours &amp; Location</h2>
-        <p class="hours-address">📍 142 Main Street, Falmouth, MA 02540</p>
-        <table class="hours-table">
-          <tbody>
-            <tr><td>Monday – Thursday</td><td>11 AM – 9 PM</td></tr>
-            <tr><td>Friday – Saturday</td><td>11 AM – 10 PM</td></tr>
-            <tr><td>Sunday</td><td>Noon – 9 PM</td></tr>
-          </tbody>
-        </table>
-        <p class="seasonal-note">⚠️ Seasonal hours: Open Memorial Day through Labor Day. Call ahead for shoulder-season hours.</p>
-      </div>
-      <div class="map-placeholder">
-        <div class="map-inner">
-          <span>🗺️</span>
-          <p>142 Main St<br />Falmouth, MA</p>
-          <a href="https://maps.google.com/?q=142+Main+St+Falmouth+MA" target="_blank" class="btn btn-outline">Get Directions</a>
-        </div>
-      </div>
-    </div>
-  </section>
+            <!-- Water -->
+            <rect width="560" height="480" fill="url(#water)"/>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="container contact-inner">
-      <h2>Say Hello</h2>
-      <p>Have a question, want to book a private event, or just want to suggest your dream flavor? We'd love to hear from you.</p>
-      <form class="contact-form" onsubmit="handleSubmit(event)">
-        <div class="form-row">
-          <input type="text" placeholder="Your name" required />
-          <input type="email" placeholder="Email address" required />
+            <!-- Mainland -->
+            <path d="M 0,0 L 560,0 L 560,152 L 430,144 L 340,146 L 260,150 L 200,154 L 160,158 L 130,162 L 100,166 L 72,170 L 48,173 L 0,176 Z" fill="#0b2218" opacity="0.9"/>
+            <path d="M 0,176 L 48,173 L 72,170 L 100,166 L 130,162 L 160,158 L 200,154 L 260,150 L 340,146 L 430,144 L 560,152" stroke="#1a5c34" stroke-width="1" fill="none" opacity="0.4"/>
+
+            <!-- Canal (water cut) -->
+            <path d="M 68,174 Q 125,166 204,160" stroke="#001433" stroke-width="11" fill="none"/>
+            <path d="M 68,174 Q 125,166 204,160" stroke="#003399" stroke-width="5" fill="none" opacity="0.8"/>
+            <text x="136" y="157" fill="#4477ff" font-family="'Press Start 2P',monospace" font-size="5" text-anchor="middle">CANAL</text>
+
+            <!-- Cape Cod land -->
+            <path id="cape" d="
+              M 108,172
+              L 190,145 L 275,128 L 348,122 L 408,128 L 450,146 L 472,170
+              L 490,150 L 502,120 L 508,90 L 504,62 L 492,42 L 472,34
+              L 450,32 L 428,36 L 410,56 L 400,82 L 392,112 L 385,145
+              L 379,178 L 374,212 L 371,246 L 370,278 L 376,300
+              L 390,316 L 412,326 L 440,330 L 464,326 L 488,312 L 508,295
+              L 502,316 L 478,342 L 445,358 L 408,366 L 368,372
+              L 325,376 L 282,378 L 240,380 L 200,386 L 165,395
+              L 132,403 L 106,408 L 84,400 L 68,385
+              L 58,358 L 60,326 L 66,292 L 76,258 L 86,224 L 96,196
+              L 108,172 Z
+            " fill="url(#land)" stroke="#39ff14" stroke-width="1.5"/>
+
+            <!-- Neon glow outline -->
+            <use href="#cape" fill="none" stroke="#39ff14" stroke-width="0.6" opacity="0.3" filter="url(#glow)"/>
+
+            <!-- Falmouth marker - pulsing rings -->
+            <circle cx="118" cy="403" r="20" fill="#FFD700" opacity="0.12" filter="url(#mglow)">
+              <animate attributeName="r" values="10;26;10" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0.3;0.03;0.3" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="118" cy="403" r="7" fill="#FFD700" filter="url(#mglow)">
+              <animate attributeName="opacity" values="1;0.2;1" dur="0.9s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="118" cy="403" r="3" fill="#fff"/>
+
+            <!-- Falmouth label box -->
+            <rect x="130" y="394" width="124" height="20" fill="#000" fill-opacity="0.85" rx="2"/>
+            <text x="135" y="408" fill="#FFD700" font-family="'Press Start 2P',monospace" font-size="6.5">SCOOPS ON THE CAPE</text>
+
+            <!-- Town labels -->
+            <text x="455" y="306" fill="#00ffff" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">CHATHAM</text>
+            <text x="444" y="42" fill="#00ffff" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">P-TOWN</text>
+            <text x="310" y="146" fill="#39ff14" font-family="'Press Start 2P',monospace" font-size="7" text-anchor="middle">CAPE COD</text>
+            <text x="390" y="200" fill="#39ff14" font-family="'Press Start 2P',monospace" font-size="5" text-anchor="middle" opacity="0.6">OUTER CAPE</text>
+
+            <!-- "You are here" dashed line -->
+            <line x1="118" y1="412" x2="118" y2="438" stroke="#FFD700" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.7"/>
+            <text x="118" y="452" fill="#FFD700" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">▲ YOU ARE HERE</text>
+
+            <!-- Compass -->
+            <g transform="translate(516,424)">
+              <circle r="24" fill="#000" fill-opacity="0.7" stroke="#FFD700" stroke-width="1.5"/>
+              <text y="-11" fill="#FFD700" font-family="'Press Start 2P',monospace" font-size="8" text-anchor="middle">N</text>
+              <text y="18"  fill="#666" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">S</text>
+              <text x="-19" y="4" fill="#666" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">W</text>
+              <text x="19"  y="4" fill="#666" font-family="'Press Start 2P',monospace" font-size="6" text-anchor="middle">E</text>
+              <line x1="0" y1="-14" x2="0" y2="0" stroke="#FFD700" stroke-width="2"/>
+              <line x1="0" y1="4" x2="0" y2="14" stroke="#666" stroke-width="1"/>
+              <line x1="-14" y1="0" x2="14" y2="0" stroke="#666" stroke-width="1"/>
+            </g>
+
+            <!-- Water label -->
+            <text x="30" y="350" fill="#003399" font-family="'Press Start 2P',monospace" font-size="6" opacity="0.6" transform="rotate(-90,30,350)">BUZZARDS BAY</text>
+            <text x="540" y="240" fill="#003399" font-family="'Press Start 2P',monospace" font-size="6" opacity="0.6" transform="rotate(90,540,240)">ATLANTIC</text>
+          </svg>
         </div>
-        <textarea placeholder="Your message…" rows="5" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
-        <p class="form-success" id="form-success">Thanks! We'll be in touch soon. 🍦</p>
-      </form>
-      <div class="contact-socials">
-        <p>Follow us for daily flavor drops</p>
-        <div class="social-links">
-          <a href="#">Instagram</a>
-          <a href="#">Facebook</a>
-          <a href="#">TikTok</a>
+
+        <div class="map-info">
+          <div class="info-block">
+            <h3>📍 LOCATION</h3>
+            <p>142 Main Street<br/>Falmouth, MA 02540</p>
+          </div>
+          <div class="info-block" id="hours">
+            <h3>🕐 HOURS</h3>
+            <table class="hours-t">
+              <tr><td>MON–THU</td><td>11AM–9PM</td></tr>
+              <tr><td>FRI–SAT</td><td>11AM–10PM</td></tr>
+              <tr><td>SUNDAY</td><td>NOON–9PM</td></tr>
+            </table>
+          </div>
+          <div class="info-block">
+            <h3>📞 CONTACT</h3>
+            <p>(508) 555-0192<br/>scoops@capecod.com</p>
+          </div>
+          <div class="seasonal-warn">⚠ SEASONAL · MEM DAY → LABOR DAY</div>
+          <a href="https://maps.google.com/?q=142+Main+St+Falmouth+MA" target="_blank" class="btn-retro btn-sm">▶ GET DIRECTIONS</a>
         </div>
       </div>
     </div>
@@ -155,8 +221,13 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>© 2026 Scoops on the Cape · 142 Main Street, Falmouth, MA · (508) 555-0192</p>
-    <p class="footer-love">Made with ❤️ and a lot of sprinkles on Cape Cod</p>
+    <div class="footer-strip">
+      <span class="pac-mini"></span>
+      <span class="dot-dots">· · · · · · · · · · · · · ·</span>
+      <span>👻</span>
+    </div>
+    <p class="foot-main">© 2026 SCOOPS ON THE CAPE · 142 MAIN ST · FALMOUTH, MA · (508) 555-0192</p>
+    <p class="foot-sub blink">— PRESS START TO EAT AGAIN —</p>
   </footer>
 
   <script src="script.js"></script>
